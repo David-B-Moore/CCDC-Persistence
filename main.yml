@@ -1,0 +1,7 @@
+- name: Configure Kali
+  hosts: localhost
+  connection: local
+  become: true
+  roles: 
+    - name: deploy_c2_servers
+

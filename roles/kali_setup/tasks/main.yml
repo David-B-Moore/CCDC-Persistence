@@ -1,0 +1,7 @@
+---
+
+- name: Set up Tailscale
+
+- name: serve fileless malware via Python http server
+
+- name: set up tmux sessions for callbacks

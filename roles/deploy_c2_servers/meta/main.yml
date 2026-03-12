@@ -1,0 +1,26 @@
+---
+dependencies: []
+
+galaxy_info:
+  role_name: deploy_c2_servers
+  author: David-B-Moore
+  description: An Ansible Role that installs Sliver and Mythic servers on the host, then generates beacons for each. 
+  company: Cedarville University
+  license: GPLv3
+  min_ansible_version: "2.10"
+  platforms:
+    - name: Kali
+    - name: Debian
+      versions:
+        - buster
+        - bullseye
+        - bookworm
+    - name: Ubuntu
+      versions:
+        - bionic
+        - focal
+        - jammy
+  galaxy_tags:
+    - tagswithnospaces
+
+collections: [] # Add any collections needed here

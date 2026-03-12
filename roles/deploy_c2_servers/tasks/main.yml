@@ -1,0 +1,21 @@
+---
+
+- name: verify Sliver installation
+  block: 
+    - name: check for Sliver binaries
+      ansible.builtin.stat: 
+        path: /usr/local/bin/sliver_server
+      register: sliver_binary
+
+    - name: install Sliver
+      ansible.builtin.include_role: 
+        name: netpenguins.ludus_sliver
+      when: not sliver_binary.stat.exists
+
+# - name: Generate Sliver beacon
+# Make sure to put it in a specific directory on the host, so you can find it later.
+# Maybe use a variable for that? Default var value = /opt/c2-agents?
+
+# - name: verify Mythic installation
+
+# - name: Generate Mythic beacon
